@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "video-server": {
+      "command": "python",
+      "args": ["mcp/video_server/server.py"],
+      "description": "Load videos, extract frames, metadata, thumbnails"
+    },
+    "vision-server": {
+      "command": "python",
+      "args": ["mcp/vision_server/server.py"],
+      "description": "Qwen2.5-VL inference, OCR, scene analysis"
+    },
+    "timeline-server": {
+      "command": "python",
+      "args": ["mcp/timeline_server/server.py"],
+      "description": "Store/retrieve events, generate timeline"
+    },
+    "memory-server": {
+      "command": "python",
+      "args": ["mcp/memory_server/server.py"],
+      "description": "Temporal memory, object/people tracking"
+    },
+    "report-server": {
+      "command": "python",
+      "args": ["mcp/report_server/server.py"],
+      "description": "Generate Markdown, JSON, HTML, PDF, CSV reports"
+    }
+  }
+}
